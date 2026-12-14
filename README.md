@@ -29,7 +29,7 @@ Farklı ekranlarda kullanılabilen iki ortak bileşen.
 
 Arama sonucunda kayıt bulunmadığında boş liste mesajı gösterme.
 
-Veri Saklama
+# Veri Saklama
 
 Eklenen egzersizler uygulama açık olduğu sürece bellekte tutulur. Uygulama kapatıldığında yeni eklenen kayıtlar silinir. Bu projede veritabanı veya kalıcı veri saklama sistemi kullanılmamıştır.
 # FitPlan
